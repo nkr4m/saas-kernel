@@ -1,0 +1,4 @@
+io.saaskernel.autoconfigure.SaasObservabilityAutoConfiguration
+io.saaskernel.autoconfigure.SaasTenancyAutoConfiguration
+io.saaskernel.autoconfigure.SaasContainmentAutoConfiguration
+io.saaskernel.autoconfigure.SaasMeteringAutoConfiguration

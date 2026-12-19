@@ -1,0 +1,3 @@
+<configuration>
+    <include resource="saas-kernel-logback.xml"/>
+</configuration>

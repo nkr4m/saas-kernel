@@ -1,0 +1,13 @@
+io\saaskernel\autoconfigure\SaasKernelProperties.class
+io\saaskernel\autoconfigure\SaasTenancyAutoConfiguration.class
+io\saaskernel\autoconfigure\SaasMeteringAutoConfiguration$1.class
+io\saaskernel\autoconfigure\SaasObservabilityAutoConfiguration.class
+io\saaskernel\autoconfigure\SaasTenancyAutoConfiguration$1.class
+io\saaskernel\autoconfigure\SaasKernelProperties$Observability.class
+io\saaskernel\autoconfigure\SaasMeteringAutoConfiguration.class
+io\saaskernel\autoconfigure\SaasKernelProperties$DynamicDebug.class
+io\saaskernel\autoconfigure\SaasKernelProperties$Tenancy.class
+io\saaskernel\autoconfigure\SaasKernelProperties$Containment.class
+io\saaskernel\autoconfigure\SaasKernelProperties$Metering.class
+io\saaskernel\autoconfigure\SaasObservabilityAutoConfiguration$DynamicDebugRedisConfiguration.class
+io\saaskernel\autoconfigure\SaasContainmentAutoConfiguration.class

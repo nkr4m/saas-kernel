@@ -1,0 +1,11 @@
+io\saaskernel\containment\bulkhead\TenantBulkheadRegistry$Slot.class
+io\saaskernel\containment\bulkhead\TenantBulkheadRegistry.class
+io\saaskernel\containment\ratelimit\RateLimitDecision.class
+io\saaskernel\containment\ratelimit\RedisTokenBucketRateLimiter.class
+io\saaskernel\containment\fairqueue\WeightedFairQueue$TenantQueue.class
+io\saaskernel\containment\guard\ExecutionDeadline.class
+io\saaskernel\containment\ratelimit\CostResolver.class
+io\saaskernel\containment\fairqueue\WeightedFairQueue.class
+io\saaskernel\containment\sharding\ShuffleShardRouter.class
+io\saaskernel\containment\bulkhead\TenantBulkheadRegistry$Lease.class
+io\saaskernel\containment\web\ContainmentFilter.class

@@ -1,0 +1,42 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: saas-kernel-demo
+  datasource:
+    url: jdbc:postgresql://localhost:5432/saas_kernel
+    username: saas_app_user
+    password: dev_password
+    hikari:
+      maximum-pool-size: 10
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  kafka:
+    bootstrap-servers: localhost:9092
+
+saas:
+  kernel:
+    tenancy:
+      enabled: true
+      wrap-datasource: true
+      datasource-bean-name: dataSource
+    observability:
+      enabled: true
+      slow-threshold-ms: 1000
+      dynamic-debug:
+        enabled: true
+    containment:
+      enabled: true
+      bucket-capacity: 6
+      refill-per-second: 1.0
+      max-concurrency: 2
+      fail-open: true
+    metering:
+      enabled: true
+      fail-open: false
+      kafka-topic: saas.usage.events
+      pricing-version: v1.0
+      default-cost-per-request: 1

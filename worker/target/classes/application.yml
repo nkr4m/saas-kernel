@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: saas-kernel-worker
+  main:
+    web-application-type: none
+  datasource:
+    url: jdbc:postgresql://localhost:5432/saas_kernel
+    username: saas_billing_worker
+    password: worker_dev_password
+    hikari:
+      maximum-pool-size: 10
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      auto-offset-reset: earliest
+
+saas:
+  worker:
+    topic: saas.usage.events
+    dlt-topic: saas.usage.events.dlt
+    group-id: saas-billing-worker
+    concurrency: 3
+    partitions: 3
+    retry-backoff-ms: 1000
+    max-retry-attempts: 3

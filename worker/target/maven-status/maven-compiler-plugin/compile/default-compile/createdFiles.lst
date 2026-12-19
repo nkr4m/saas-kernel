@@ -1,0 +1,5 @@
+io\saaskernel\worker\consumer\UsageEventListener.class
+io\saaskernel\worker\ledger\BillingLedgerService.class
+io\saaskernel\worker\config\WorkerProperties.class
+io\saaskernel\worker\config\KafkaConsumerConfig.class
+io\saaskernel\worker\WorkerApplication.class

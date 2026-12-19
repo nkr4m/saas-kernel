@@ -1,0 +1,6 @@
+io\saaskernel\metering\interceptor\MeteringInterceptor$PendingCharge.class
+io\saaskernel\metering\quota\CreditOutcome.class
+io\saaskernel\metering\interceptor\MeteringInterceptor.class
+io\saaskernel\metering\quota\CreditResult.class
+io\saaskernel\metering\publisher\UsageEventPublisher.class
+io\saaskernel\metering\quota\RedisCreditQuotaService.class

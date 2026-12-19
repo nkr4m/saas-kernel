@@ -1,0 +1,3 @@
+io\saaskernel\tenancy\web\TenantFilter.class
+io\saaskernel\tenancy\async\TenantTaskDecorator.class
+io\saaskernel\tenancy\persistence\TenantAwareDataSource.class
